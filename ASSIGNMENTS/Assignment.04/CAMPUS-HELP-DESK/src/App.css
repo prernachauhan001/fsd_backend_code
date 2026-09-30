@@ -1,0 +1,427 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+  background: linear-gradient(
+    135deg,
+    #1e3a8a,
+    #2563eb
+  );
+
+  color: white;
+  text-align: center;
+
+  padding: 45px 20px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 16px;
+  color: #dbeafe;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+main {
+  width: 92%;
+  max-width: 1000px;
+
+  margin: 35px auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.box {
+  background: #ffffff;
+
+  padding: 30px;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.07);
+
+  border: 1px solid #e5e7eb;
+}
+
+.box h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+
+  color: #1e3a8a;
+
+  font-size: 23px;
+
+  border-bottom: 2px solid #e5e7eb;
+
+  padding-bottom: 12px;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+form {
+  width: 100%;
+}
+
+form label {
+  display: block;
+
+  margin-top: 18px;
+  margin-bottom: 7px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #374151;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+
+  padding: 12px 14px;
+
+  font-size: 15px;
+
+  font-family: inherit;
+
+  color: #111827;
+
+  background-color: #ffffff;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+
+  outline: none;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #9ca3af;
+}
+
+
+/* Focus */
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+/* Textarea */
+
+form textarea {
+  min-height: 120px;
+
+  resize: vertical;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+form button {
+  margin-top: 25px;
+
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #2563eb;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+form button:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-1px);
+}
+
+form button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   REQUEST CARD
+========================================= */
+
+.request {
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+
+  border-left: 5px solid #2563eb;
+
+  padding: 20px;
+
+  margin-top: 16px;
+
+  border-radius: 10px;
+
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.request:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Request title */
+
+.request h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+
+  color: #1e3a8a;
+
+  font-size: 19px;
+}
+
+
+/* Request information */
+
+.request p {
+  margin: 8px 0;
+
+  color: #4b5563;
+
+  line-height: 1.5;
+}
+
+.request strong {
+  color: #1f2937;
+}
+
+
+/* =========================================
+   EDIT BUTTON
+========================================= */
+
+.edit {
+  background: #f59e0b;
+
+  color: white;
+
+  border: none;
+
+  padding: 9px 17px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-top: 12px;
+
+  margin-right: 8px;
+
+  transition: background 0.2s;
+}
+
+.edit:hover {
+  background: #d97706;
+}
+
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.delete {
+  background: #ef4444;
+
+  color: white;
+
+  border: none;
+
+  padding: 9px 17px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  margin-top: 12px;
+
+  transition: background 0.2s;
+}
+
+.delete:hover {
+  background: #dc2626;
+}
+
+
+/* =========================================
+   EMPTY MESSAGE
+========================================= */
+
+.box > p {
+  text-align: center;
+
+  color: #6b7280;
+
+  padding: 25px;
+
+  background: #f8fafc;
+
+  border-radius: 8px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+
+  header {
+    padding: 35px 15px;
+  }
+
+  header h1 {
+    font-size: 27px;
+  }
+
+  header p {
+    font-size: 14px;
+  }
+
+  main {
+    width: 94%;
+
+    margin: 25px auto;
+  }
+
+  .box {
+    padding: 20px;
+  }
+
+  .box h2 {
+    font-size: 20px;
+  }
+
+  form input,
+  form select,
+  form textarea {
+    font-size: 14px;
+  }
+
+  .request {
+    padding: 16px;
+  }
+
+}
+
+
+/* =========================================
+   VERY SMALL SCREENS
+========================================= */
+
+@media (max-width: 400px) {
+
+  header h1 {
+    font-size: 23px;
+  }
+
+  .box {
+    padding: 16px;
+  }
+
+  form button,
+  .edit,
+  .delete {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .delete {
+    margin-top: 8px;
+  }
+
+}
